@@ -1,5 +1,9 @@
 {
-  "buildCommand": "npm run build",
+  "buildCommand": "npm install && npm run build",
   "outputDirectory": "build",
-  "framework": null
+  "framework": null,
+  "installCommand": "npm install",
+  "env": {
+    "CI": "true"
+  }
 }
