@@ -1,10 +1,5 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": "build",
-  "framework": "vite",
-  "installCommand": "npm ci",
-  "devCommand": "npm run dev",
-  "env": {
-    "VITE_API_BASE_URL": "@vite_api_base_url"
-  }
+  "framework": null
 }
